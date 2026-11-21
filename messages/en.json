@@ -1,0 +1,468 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "doctors": "Our Doctors",
+    "services": "Services",
+    "contact": "Contact Us",
+    "bookAppointment": "Book Appointment"
+  },
+  "hero": {
+    "eyebrow": "Welcome to Expert Medical",
+    "heading1": "Redefining",
+    "heading2": "Excellence",
+    "heading3": "in Healthcare",
+    "subtitle": "Experience a new standard of bespoke medical care where clinical precision meets uncompromising luxury.",
+    "btn1": "Book Appointment",
+    "btn2": "Our Specialties"
+  },
+  "mission": {
+    "eyebrow": "Our Mission",
+    "heading": "Crafting Healthier Futures with Elegance and Care",
+    "body1": "At Expert Medical, we believe healthcare is more than just treatment; it's a personalized journey toward longevity and well-being. Our mission is to provide an environment of absolute tranquility while delivering world-class medical expertise through our dedicated team of global specialists.",
+    "body2": "Every detail of our center, from the curated art to the cutting-edge diagnostic technology, is designed with your comfort and privacy in mind.",
+    "link": "Discover Our Story"
+  },
+  "services": {
+    "eyebrow": "Our Expertise",
+    "heading": "Holistic & Specialized Treatments",
+    "description": "We offer a curated range of medical services, blending cutting-edge technology with personalized care plans tailored to your unique physiology.",
+    "learnMore": "Learn more",
+    "items": [
+      {
+        "title": "Oral & Maxillofacial Surgeon",
+        "description": "Consultant-level surgical care for the face, jaw, and oral cavity."
+      },
+      {
+        "title": "Neurology Specialist",
+        "description": "Diagnosis and treatment of disorders affecting the brain and nervous system."
+      },
+      {
+        "title": "Longevity-Focused Physician",
+        "description": "Preventive and performance medicine aimed at extending healthspan."
+      }
+    ],
+    "pageItems": [
+      {
+        "title": "Specialist Endodontics",
+        "description": "Root canal treatment and inner-tooth care by a certified specialist."
+      },
+      {
+        "title": "Oral & Maxillofacial Surgeon",
+        "description": "Consultant-level surgical care for the face, jaw, and oral cavity."
+      },
+      {
+        "title": "Specialist Prosthodontist",
+        "description": "Restoration and replacement of teeth with crowns, bridges, and dentures."
+      },
+      {
+        "title": "Specialist in Orthodontics",
+        "description": "Braces, aligners, and bite correction from a certified orthodontist."
+      },
+      {
+        "title": "Implantology & General Dentistry",
+        "description": "Dental implants and comprehensive general dental care under one roof."
+      },
+      {
+        "title": "Experienced Dentist",
+        "description": "Routine checkups, cleanings, and broad dental care for the whole family."
+      },
+      {
+        "title": "Neurology Specialist",
+        "description": "Diagnosis and treatment of disorders affecting the brain and nervous system."
+      },
+      {
+        "title": "Longevity-Focused Physician",
+        "description": "Preventive and performance medicine aimed at extending healthspan."
+      }
+    ]
+  },
+  "servicesHero": {
+    "eyebrow": "Our Services",
+    "heading1": "Our",
+    "heading2": "Services",
+    "subtitle": "Discover a comprehensive selection of medical treatments enriched with advanced technologies and personalized care plans tailored to your unique physiology.",
+    "primaryCta": "Book Appointment",
+    "secondaryCta": "Our Specialties"
+  },
+  "doctors": {
+    "eyebrow": "Our Specialists",
+    "heading": "World-Class Doctors",
+    "subtitle": "Leading experts in their respective fields, dedicated to providing the highest standard of personalized care.",
+    "viewAll": "View All Doctors",
+    "roles": [
+      "Chief of Cardiology",
+      "Neurology Specialist",
+      "Dermatology Lead",
+      "Orthopedic Surgeon"
+    ]
+  },
+  "stats": {
+    "items": [
+      {
+        "label": "20+ Years Experience",
+        "description": "A legacy of medical excellence and trusted care."
+      },
+      {
+        "label": "World-Class Specialties",
+        "description": "Accredited clinics with international recognition."
+      },
+      {
+        "label": "Global Branches",
+        "description": "Strategic locations in the world's leading cities."
+      },
+      {
+        "label": "Uncompromising Quality",
+        "description": "Adhering to the most stringent safety protocols."
+      }
+    ]
+  },
+  "clinics": {
+    "eyebrow": "Our Presence",
+    "heading": "Visit Our Clinics",
+    "viewOnMap": "View on map",
+    "items": [
+      {
+        "city": "Dubai",
+        "address": "5 Al Ariha Street - Al Shamkha - SH20 - Abu Dhabi",
+        "building": "United Arab Emirates",
+        "hoursWeekdays": "Mon - Sat: 08:00 AM - 10:00 PM",
+        "hoursSunday": "Sun: Closed"
+      },
+      {
+        "city": "Abu Dhabi",
+        "address": "5 شارع الأرْيَحِيَّة – الشامخة – أبوظبي",
+        "building": "Abu Dhabi, United Arab Emirates",
+        "hoursWeekdays": "Mon - Sat: 09:00 AM - 09:00 PM",
+        "hoursSunday": "Sun: Closed"
+      }
+    ]
+  },
+  "aboutHero": {
+    "eyebrow": "About Expert Medical",
+    "heading1": "Excellence and dedication in",
+    "heading2": "your healthcare",
+    "subtitle": "A heritage of world-class medicine with a modern, personalized approach built around your wellbeing and privacy.",
+    "primaryCta": "Book Appointment",
+    "secondaryCta": "Our Story"
+  },
+  "aboutStory": {
+    "eyebrow": "A Vision of Timeless Care",
+    "heading": "Where clinical precision meets refined hospitality",
+    "body1": "Expert Medical was founded to elevate the patient experience through meticulous attention, cutting-edge diagnostics, and a deep respect for the individual.",
+    "body2": "Our multidisciplinary teams craft care plans that blend advanced treatments with compassionate guidance, ensuring every visit feels calm, confident, and discreet.",
+    "highlights": [
+      {
+        "title": "Our Mission",
+        "body": "Deliver bespoke healthcare with unwavering standards of safety, empathy, and excellence."
+      },
+      {
+        "title": "Our Vision",
+        "body": "Set a global benchmark for private medical care defined by trust, artistry, and outcomes."
+      }
+    ],
+    "values": [
+      "Personalized care with dedicated concierge support",
+      "Evidence-led treatment with holistic wellness focus",
+      "Elevated environments designed for comfort and privacy"
+    ]
+  },
+  "aboutTeam": {
+    "eyebrow": "EXPERTISE WITHOUT BORDERS",
+    "heading": "Masters of Modern Medicine",
+    "body": "Our team is composed of internationally board-certified doctors who are leaders in their respective fields. From cardiology to dermatology, our specialists collaborate to provide a holistic and integrated approach to your health. We believe that the best outcomes are achieved when expertise is shared.",
+    "cta": "MEET OUR DOCTORS"
+  },
+  "doctorsHero": {
+    "eyebrow": "World-Class Specialists",
+    "heading1": "Our",
+    "heading2": "Doctors",
+    "subtitle": "Meet the global experts dedicated to your well-being. Our distinguished team combines decades of experience with a compassionate, personalized approach to care.",
+    "primaryCta": "Book Appointment",
+    "secondaryCta": "Our Specialists"
+  },
+  "doctorsGrid": {
+    "filterLabel": "Filter Specialists",
+    "allSpecialties": "All Specialties",
+    "specialties": {
+      "generalDentistry": "General Dentistry",
+      "orthodontics": "Orthodontics",
+      "prosthodontics": "Prosthodontics",
+      "endodontics": "Endodontics",
+      "oralSurgery": "Oral Surgery",
+      "neurology": "Neurology",
+      "longevity": "Longevity Medicine"
+    },
+    "cardLabel": "Dr",
+    "roles": [
+      "Implantology and General Dentistry",
+      "Specialist in Orthodontics",
+      "Longevity-Focused Physician",
+      "Experienced Dentist"
+    ],
+    "noResults": "No specialists found for this category.",
+    "loadMore": "Load More Specialists"
+  },
+  "testimonials": {
+    "items": [
+      {
+        "quote": "Very good experience with Dr. Mudathir. He did my wisdom tooth extraction within minutes. I had no good experience with any dentist before, but I was really satisfied with the professional approach of the doctor. I really recommend this clinic.",
+        "author": "Sadia Akbar",
+        "role": "Patient"
+      },
+      {
+        "quote": "The center is one of the best I visited in Abu Dhabi. It is so clean, with professional staff, and I was with Dr. Mudather Bakhit. He has a hand of gold, mashallah, and he is one of the best doctors who treated my teeth. May Allah give him all the best. Thanks to the management for this great facility.",
+        "author": "J Mustapha",
+        "role": "Patient"
+      },
+      {
+        "quote": "The centre is clean and the ambiance is suitable for healing. The staff are friendly, professional, and accommodating. Dr. Tasneem is one of the best. Her hands are indeed a great blessing, and she is excellent at her work. She is also very good when dealing with children, which helps prevent trauma during dental visits.",
+        "author": "Nathalie Mae Astorga",
+        "role": "Patient"
+      }
+    ]
+  },
+  "cta": {
+    "heading": "Ready to Begin Your Journey?",
+    "subtitle": "Contact our concierge team to schedule a private consultation and experience healthcare reimagined.",
+    "button": "Book Appointment"
+  },
+  "bookingPage": {
+    "phoneBooking": {
+      "description": "Call the clinic to arrange an appointment."
+    },
+    "metadata": {
+      "title": "Wellness Journey | Expert Medical Center",
+      "description": "Start your wellness journey - book your appointment by choosing your branch, specialty, and specialist."
+    },
+    "eyebrow": "Premium Healthcare",
+    "heading": "Schedule Your Consultation",
+    "form": {
+      "title": "Patient Details",
+      "subtitle": "Please enter your personal information to proceed.",
+      "fields": {
+        "fullName": {
+          "label": "Full Name",
+          "placeholder": "e.g. Jonathan Doe"
+        },
+        "email": {
+          "label": "Email Address",
+          "placeholder": "name@example.com"
+        },
+        "phone": {
+          "label": "Phone Number",
+          "placeholder": "50 123 4567"
+        },
+        "birthDate": {
+          "label": "Date Of Birth",
+          "placeholder": "mm/dd/yyyy"
+        },
+        "provider": {
+          "label": "Preferred Doctor",
+          "placeholder": "Select a Doctor",
+          "empty": "No doctors available right now"
+        },
+        "notes": {
+          "label": "Medical Notes (Optional)",
+          "placeholder": "Please describe any specific symptoms, allergies, or requirements..."
+        }
+      },
+      "insurance": {
+        "title": "I have medical insurance",
+        "subtitle": "Check this box to verify your coverage. Please bring your valid insurance card to the appointment.",
+        "selectLabel": "Select Provider",
+        "placeholder": "Select Insurance Provider...",
+        "empty": "No doctors available right now"
+      },
+      "notifications": {
+        "sending": "Sending...",
+        "success": "Your booking request was sent successfully.",
+        "error": "The booking request could not be sent. Check the mail settings and try again."
+      },
+      "submit": "Book An Appointment"
+    },
+    "trustBadges": {
+      "secureBooking": "Secure Booking",
+      "privacyProtected": "Privacy Protected",
+      "concierge": "24 / 7 Concierge"
+    }
+  },
+  "booking": {
+    "currency": "AED",
+    "nav": {
+      "back": "Back",
+      "continue": "Continue ->"
+    },
+    "stepper": {
+      "service": "SERVICE",
+      "schedule": "SCHEDULE",
+      "details": "DETAILS",
+      "payment": "PAYMENT",
+      "done": "DONE"
+    },
+    "datetime": {
+      "at": "at"
+    },
+    "serviceStep": {
+      "title": "Select Service",
+      "subtitle": "Choose your preferred branch, specialty, service, and specialist.",
+      "branch": {
+        "label": "Choose Branch",
+        "placeholder": "Select a Branch",
+        "loading": "Loading branches..."
+      },
+      "specialty": {
+        "label": "Choose Specialty",
+        "placeholder": "Select a Specialty",
+        "loading": "Loading specialties...",
+        "selectBranchFirst": "Select a branch first"
+      },
+      "service": {
+        "label": "Choose Service",
+        "placeholder": "Select a Service",
+        "loading": "Loading services...",
+        "selectSpecialtyFirst": "Select a specialty first"
+      },
+      "doctor": {
+        "label": "Choose Doctor",
+        "placeholder": "Select a Doctor",
+        "loading": "Loading doctors...",
+        "selectServiceFirst": "Select a service first"
+      },
+      "nextLabel": "Continue to Schedule ->"
+    },
+    "scheduleStep": {
+      "days": {
+        "sun": "SUN",
+        "mon": "MON",
+        "tue": "TUE",
+        "wed": "WED",
+        "thu": "THU",
+        "fri": "FRI",
+        "sat": "SAT"
+      },
+      "timeGroups": {
+        "morning": "Morning",
+        "afternoon": "Afternoon"
+      },
+      "availableSlots": "Available Time Slots",
+      "selectDatePrompt": "Select a date on the calendar",
+      "loadingSlots": "Loading slots...",
+      "noSlots": "No available slots",
+      "noSlotsSub": "for this date",
+      "selectDateToView": "Select a date to view",
+      "availableTimeSlots": "available time slots",
+      "nextLabel": "Proceed to Details ->"
+    },
+    "detailsStep": {
+      "title": "Patient Details",
+      "subtitle": "Please enter your personal information to proceed.",
+      "firstName": {
+        "label": "First Name",
+        "placeholder": "e.g. Jonathan"
+      },
+      "lastName": {
+        "label": "Last Name",
+        "placeholder": "e.g. Doe"
+      },
+      "email": {
+        "label": "Email Address",
+        "placeholder": "name@example.com"
+      },
+      "phone": {
+        "label": "Phone Number",
+        "placeholder": "50 123 4567"
+      },
+      "symptoms": {
+        "label": "Symptoms / Notes (Optional)",
+        "placeholder": "Please describe any specific symptoms, allergies, or requirements..."
+      },
+      "insurance": {
+        "title": "I have medical insurance",
+        "subtitle": "Check this box to verify your coverage. Please bring your valid insurance card to the appointment.",
+        "selectLabel": "Select Provider",
+        "placeholder": "Select Insurance Provider..."
+      },
+      "nextLabel": "Proceed to Payment ->"
+    },
+    "paymentStep": {
+      "title": "Payment Method",
+      "subtitle": "Choose your preferred payment method to secure your appointment.",
+      "methods": {
+        "online": {
+          "title": "Pay Now",
+          "subtitle": "Secure Online via Stripe"
+        },
+        "clinic": {
+          "title": "Pay at Clinic",
+          "subtitle": "Cash or Card upon arrival"
+        }
+      },
+      "summary": {
+        "consultationFee": "Consultation Fee",
+        "vat": "VAT (5%)",
+        "total": "Total"
+      },
+      "onlineInfo": "You will be redirected to Stripe's secure checkout page. Your card details are handled directly by Stripe and never stored on our servers.",
+      "clinicInfo": "Your appointment slot will be reserved. Please pay the consultation fee upon arrival at the clinic.",
+      "processing": "Processing...",
+      "proceedCheckout": "Proceed to Checkout ->",
+      "confirmBooking": "Confirm Booking"
+    },
+    "doneStep": {
+      "title": "Booking Confirmed",
+      "subtitle": "Thank you for choosing Expert Medical Center. Your appointment has been successfully scheduled.",
+      "appointmentId": "Appointment ID",
+      "branch": "Branch",
+      "doctor": "Doctor",
+      "dateTime": "Date & Time",
+      "addCalendar": "Add to Calendar",
+      "downloadReceipt": "Download Receipt",
+      "returnHome": "Return to Home",
+      "placeholder": "--"
+    },
+    "leftPanel": {
+      "summaryTitle": "Booking Summary",
+      "selectionTitle": "Your Selection",
+      "branch": "Branch",
+      "specialty": "Specialty",
+      "service": "Service",
+      "doctor": "Doctor",
+      "dateTime": "Date & Time",
+      "currentlySelecting": "Currently Selecting",
+      "patient": "Patient",
+      "consultationFee": "Consultation Fee",
+      "vat": "Tax (VAT 5%)",
+      "totalToPay": "Total to Pay",
+      "placeholders": {
+        "branch": "Select branch...",
+        "specialty": "Select specialty...",
+        "service": "Select service...",
+        "doctor": "Select doctor...",
+        "pending": "Pending...",
+        "missing": "--"
+      }
+    },
+    "trustBadges": {
+      "secureBooking": "Secure Booking",
+      "privacyProtected": "Privacy Protected",
+      "concierge": "24/7 Concierge",
+      "sslEncrypted": "SSL Encrypted",
+      "trustedPartners": "Trusted Partners"
+    },
+    "errors": {
+      "paymentNotCompleted": "Payment was not completed. Please try again.",
+      "confirmBookingFailed": "Something went wrong confirming your booking. Please contact support.",
+      "generic": "Something went wrong. Please try again."
+    }
+  },
+  "footer": {
+    "address": "5 Al Ariha Street, Al Shamkha, Abu Dhabi",
+    "tagline": "Redefining medical excellence with a focus on luxury, privacy, and clinical precision for the global citizen.",
+    "quickLinks": "Quick Links",
+    "contact": "Contact",
+    "copyright": "© 2026 Expert Medical Center. All rights reserved.",
+    "privacyPolicy": "Privacy Policy",
+    "termsOfUse": "Terms of Use"
+  }
+}
